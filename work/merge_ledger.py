@@ -3,7 +3,7 @@ into work/ledger.csv. Validates schema, verifies evidence verbatim against the s
 renumbers temp ids to L-ids, remaps supersedes_id. Idempotent: rows already merged
 (tracked in ledger-parts/ID-MAP.csv) are not added twice."""
 import csv, glob, os, re, sys, collections
-ROOT = r"C:\Users\sammh\Elim AVPRO production station"
+ROOT = r"C:\Users\sammh\Repos\Elim AVPRO production station"
 os.chdir(ROOT)
 HDR = "id,topic,subject,value,status,owner,source_type,source_ref,date,evidence,supersedes_id,notes".split(",")
 TOP = set("cases rack-layout panel-avpro panel-wing umbilical cameras video audio-dante network power cooling cabling monitors bom-pricing team-roles process ops-config roadmap other".split())

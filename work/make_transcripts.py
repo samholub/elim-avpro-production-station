@@ -1,5 +1,5 @@
 import json, os, re
-ROOT = r"C:\Users\sammh\Elim AVPRO production station"
+ROOT = r"C:\Users\sammh\Repos\Elim AVPRO production station"
 os.chdir(ROOT)
 C = {x["uuid"][:8]: x for x in json.load(open("_raw/export/conversations/conversations.json", encoding="utf-8"))}
 
