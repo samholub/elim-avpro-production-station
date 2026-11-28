@@ -1,5 +1,7 @@
 # ELIM AVPRO Production Station
 
+> **Planning only, not maintained.** Today's rig is [HARDWARE-RUNBOOK.md](https://github.com/samholub/ELIM-production-main/blob/main/HARDWARE-RUNBOOK.md) in the ELIM app repo. Nothing here is a source of truth for today's rig unless Sam confirms it there (Sam, 2026-11-27).
+
 The build docs for the ELIM production workstation: a ProX AVPRO rolling case for video, network and power, the Behringer Wing in a ProX BXWING flip case beside it, and one labeled panel on the back where every field cable plugs in. This repo is the master copy.
 
 > [!IMPORTANT]

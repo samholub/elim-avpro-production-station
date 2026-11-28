@@ -1,5 +1,7 @@
 # Current Rig
 
+> **Planning only, not maintained.** Today's rig is [HARDWARE-RUNBOOK.md](https://github.com/samholub/ELIM-production-main/blob/main/HARDWARE-RUNBOOK.md) in the ELIM app repo. Nothing here is a source of truth for today's rig unless Sam confirms it there (Sam, 2026-11-27).
+
 The ELIM production rig **as it runs today**: the physical side only. This is not the AVPRO proposal (that's `build/`). This file changes only when the real rig changes.
 
 **Operating settings are not copied here.** IP addresses, ATEM and HyperDeck configuration, audio levels, camera settings, Dante routes and the Sunday checklist live in the ELIM Production App project: [HARDWARE-RUNBOOK.md](https://github.com/samholub/ELIM-production-main/blob/main/HARDWARE-RUNBOOK.md) (network and ATEM sections), [OPEN-ITEMS.md](https://github.com/samholub/ELIM-production-main/blob/main/OPEN-ITEMS.md), and the app's checklist. For facts about today's rig, the app wins.

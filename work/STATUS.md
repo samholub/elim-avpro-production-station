@@ -1,6 +1,12 @@
 # Status
 
-**Updated:** 2026-10-03 (session 11)
+**Updated:** 2026-11-27
+
+## 2026-11-27: Planning only
+
+Sam ruled this repo is a planning and budgeting exercise only. It is not maintained and is not a source of truth for today's rig, which lives in HARDWARE-RUNBOOK.md in the ELIM app repo. A note saying so now sits at the top of README.md and rig/CURRENT-RIG.md. APP-FOLLOWUPS item 7 (switch models) is withdrawn: the switches are the same model today.
+
+(Previous update: 2026-10-03, session 11.)
 **State: this repo (samholub/elim-avpro-production-station) is the master copy; `build/` is the master set.** samholub/elim-avpro is a dormant presentation experiment built from this repo at tag v1.1-baseline. It is not a source.
 
 ## 2026-10-03: Freeze
